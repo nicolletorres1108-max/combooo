@@ -1,0 +1,12 @@
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\combooo\combooo\bin\Debug\combooo.exe.config
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\combooo\combooo\bin\Debug\combooo.exe
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\combooo\combooo\bin\Debug\combooo.pdb
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\combooo\combooo\obj\Debug\combooo.csproj.AssemblyReference.cache
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\combooo\combooo\obj\Debug\combooo.Form1.resources
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\combooo\combooo\obj\Debug\combooo.Properties.Resources.resources
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\combooo\combooo\obj\Debug\combooo.csproj.GenerateResource.cache
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\combooo\combooo\obj\Debug\combooo.csproj.CoreCompileInputs.cache
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\combooo\combooo\obj\Debug\combooo.exe
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\combooo\combooo\obj\Debug\combooo.pdb
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\combooo\combooo\obj\Debug\combooo.calculoarea.resources
+C:\Users\heidy\OneDrive\Desktop\Tareaaas\combooo\combooo\obj\Debug\combooo.cambiarfondo.resources
